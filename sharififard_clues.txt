@@ -1,0 +1,11 @@
+clues/12345/clue:### Clue 2: The Lay of the Land ###
+clues/80376/clue:### Clue 3: Humans vs. Machines ###
+clues/48931/clue:### Clue 4: Moving Day ###
+clues/35014/clue:### Clue 5: Is There an Echo in Here? ###
+clues/18159/clue:### Clue 6: Which `which` is which? ###
+clues/24399/clue:### Clue 7: Make Me a Sandwhich ###
+clues/88690/clue:### Clue 8: Counting Words ###
+clues/00844/clue:### Clue 9: Searching High and Low ###
+clues/44346/clue:### Clue 10: Pipes ###
+clues/65901/clue:### Clue 11: The Final Frontier ###
+clues/60781/clue:### Clue 12: Success! ###
